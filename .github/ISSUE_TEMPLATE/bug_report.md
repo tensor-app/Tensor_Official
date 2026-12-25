@@ -17,6 +17,7 @@ A clear and concise description of the issue you faced.
 - [ ] Pulse
 - [ ] Core
 - [ ] Deep
+- [ ] BYOK
 
 ### Screenshots (if any)
 Drag and drop any screenshots here to help us understand the problem.
